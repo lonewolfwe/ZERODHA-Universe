@@ -1,0 +1,5 @@
+{
+  "name": "Portfolio Solar System",
+  "description": "A 3D visualization of stock portfolios where value dictates size and volatility dictates orbital distance. Powered by Gemini for portfolio generation.",
+  "requestFramePermissions": []
+}
